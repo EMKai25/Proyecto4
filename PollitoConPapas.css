@@ -1,0 +1,57 @@
+/* CSS para curso JavaScript aprenderaprogramar.com*/
+body {
+	font-family: sans-serif; 
+	background-color: #ECF0D3; 
+	font-size: 14px;
+}
+h1 {
+	color: #5A6617;
+}
+a {
+	text-decoration: inherit;
+}
+p{
+	text-align: center;
+	animation-timeline: white;
+	font-family: cursive;
+	font-size: 25;
+}
+img{
+	width: 450;
+	height: 350;
+}
+label {
+	color: maroon; 
+	display:block; 
+	padding:5px;
+}
+.itemsMenu{ 
+	padding: 3px 0px;
+    border-bottom: 1px solid #22252B;
+    font:cursive;
+    font-size: 18; 
+}
+.itemsMenu li { 
+	list-style: none; 
+	display: inline; 
+	margin-left:10px;
+	animation-timeline: white;
+}
+.itemsMenu li a { 
+	padding: 3px 1em;
+    border: 1px solid #778; 
+    border-bottom: none;
+    background: #DDE; 
+    text-decoration: none; 
+}
+.itemsMenu li a:link { 
+	color: #22252B; 
+}
+.itemsMenu li a:hover {
+	color: #CACFDE; 
+	background: #AAE; 
+	border-color: #227;
+} 
+.itemsMenu li a#actual { 
+	background: #AAE; 
+}
